@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maï Afrique – Tisanes, thés et gourmandises du terroir malien</title>
+<meta name="description" content="Maï Afrique valorise les plantes et produits du terroir malien : tisanes, thés et confitures, avec les femmes qui les cultivent et les cueillent. Forum Mali Kura, 11-12 décembre 2026, Bamako.">
+<link rel="canonical" href="https://jondoland-pixel.github.io/mai-afrique/">
+<meta name="theme-color" content="#1D3A14">
+<meta property="og:site_name" content="Maï Afrique">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jondoland-pixel.github.io/mai-afrique/">
+<meta property="og:title" content="Maï Afrique – Le terroir malien, prêt à infuser">
+<meta property="og:description" content="Tisanes, thés et gourmandises du terroir malien. Rencontrez-nous au Forum Mali Kura, 11-12 décembre 2026, Bamako.">
+<meta property="og:image" content="https://jondoland-pixel.github.io/mai-afrique/assets/og-image.jpg">
+<meta property="og:image:secure_url" content="https://jondoland-pixel.github.io/mai-afrique/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Maï Afrique et accroche : Le terroir malien, prêt à infuser. Forum Mali Kura, 11-12 décembre 2026, Bamako.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Maï Afrique – Le terroir malien, prêt à infuser">
+<meta name="twitter:description" content="Tisanes, thés et gourmandises du terroir malien. Forum Mali Kura, 11-12 décembre 2026, Bamako.">
+<meta name="twitter:image" content="https://jondoland-pixel.github.io/mai-afrique/assets/og-image.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --vert-profond:#1D3A14; --vert:#1F8A3C; --vert-fonce:#17702F; --brun:#3A2B2B;
+  --creme:#F7F3E8; --sable:#EDE6D3; --filet:#D8CFB6; --or:#C9A227; --or-clair:#E2C35A;
+  --titre:'Poppins',system-ui,sans-serif; --max:1120px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--brun);background:var(--creme);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--titre);line-height:1.2;margin:0;color:var(--vert-profond)}
+p{margin:0}
+
+/* Accessibilité */
+:focus-visible{outline:3px solid var(--vert-profond);outline-offset:3px;box-shadow:0 0 0 3px var(--or-clair)}
+.sombre :focus-visible{outline-color:var(--or-clair);box-shadow:none}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--creme);color:var(--vert-profond);padding:12px 20px;font-weight:700;z-index:50}
+.skip:focus{left:8px}
+
+/* Mise en page */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+@media (min-width:860px){section{padding:88px 0}}
+.surtitre{font-weight:700;letter-spacing:2px;font-size:13px;text-transform:uppercase;color:var(--vert)}
+.sombre .surtitre{color:var(--or-clair)}
+.h2{font-size:clamp(28px,6vw,40px);margin:8px 0 16px}
+.intro{max-width:680px;font-size:18px}
+.sombre{background:var(--vert-profond);color:var(--creme)}
+.sombre h2,.sombre h3{color:var(--creme)}
+
+/* En-tête */
+.entete{position:sticky;top:0;z-index:20;background:var(--vert-profond);color:var(--creme);border-bottom:3px solid var(--vert)}
+.entete-in{max-width:var(--max);margin:0 auto;padding:8px 20px;display:flex;gap:12px;align-items:center}
+.marque{display:flex;align-items:center;gap:10px;color:var(--creme);text-decoration:none;margin-right:auto;min-height:44px;min-width:0}
+.marque img{width:48px;height:48px;border-radius:50%;background:var(--creme);flex:none}
+.marque-txt{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.marque-nom{font-family:var(--titre);font-weight:700;font-size:20px;white-space:nowrap}
+.marque-slogan{font-size:12px;color:var(--or-clair);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav{display:none;gap:4px}
+.nav a{color:var(--creme);text-decoration:none;font-weight:600;font-size:15px;padding:10px 10px;min-height:44px;display:inline-flex;align-items:center;border-bottom:3px solid transparent}
+.nav a:hover{color:var(--or-clair);border-bottom-color:var(--or-clair)}
+@media (min-width:1000px){.nav{display:flex}}
+@media (max-width:420px){.marque-slogan{display:none}.marque{gap:8px}.marque img{width:40px;height:40px}.marque-nom{font-size:17px}.entete-in{padding:8px 14px;gap:8px}.entete .btn{padding:8px 12px;font-size:14px}}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--vert-profond);border-radius:999px;cursor:pointer;transition:background .15s,color .15s,border-color .15s;text-align:center}
+.btn-primaire{background:var(--vert-profond);color:var(--creme)}
+.btn-primaire:hover{background:var(--vert-fonce);border-color:var(--vert-fonce)}
+.btn-secondaire{background:transparent;color:var(--vert-profond)}
+.btn-secondaire:hover{background:var(--sable)}
+.btn-or{background:var(--or-clair);color:var(--vert-profond);border-color:var(--or-clair)}
+.btn-or:hover{background:var(--creme);border-color:var(--creme)}
+.entete .btn{min-height:44px;padding:8px 16px;font-size:15px;flex:none}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Accroche */
+.hero{padding:48px 0 64px;background:linear-gradient(180deg,var(--creme) 0%,var(--sable) 100%)}
+.hero-in{display:flex;flex-wrap:wrap-reverse;gap:32px;align-items:center}
+.hero-txt{flex:999 1 420px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.hero-logo{flex:1 1 240px;display:flex;justify-content:center}
+.hero-logo img{width:min(320px,72vw);border-radius:50%;background:var(--creme);box-shadow:0 10px 40px rgba(29,58,20,.18)}
+.badge{align-self:flex-start;background:var(--vert-profond);color:var(--creme);padding:6px 14px;border-radius:999px;font-weight:600;font-size:13px;letter-spacing:.5px}
+.h1{font-size:clamp(34px,8vw,58px);font-weight:700}
+.hero p.lead{font-size:19px;max-width:560px}
+
+/* Mission */
+.engagements{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:32px}
+.eng{background:#fff;border:1px solid var(--filet);border-top:4px solid var(--vert);border-radius:12px;padding:22px}
+.eng h3{font-size:20px;margin-bottom:6px}
+.forum{margin-top:32px;background:var(--vert-profond);color:var(--creme);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.forum strong{color:var(--or-clair)}
+
+/* Gamme */
+.ligne{margin-top:40px}
+.ligne h3{font-size:22px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.ligne h3 small{font-family:'Inter',sans-serif;font-weight:500;font-size:14px;color:#5b4b4b}
+.produits{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:14px;margin-top:16px}
+.produit{background:#fff;border:1px solid var(--filet);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.vignette{aspect-ratio:16/7;display:flex;align-items:center;justify-content:center;position:relative;color:var(--creme)}
+.vignette svg{width:44px;height:44px;opacity:.9}
+.vignette .ph{position:absolute;bottom:6px;right:8px;font-size:11px;font-weight:600;letter-spacing:.5px;opacity:.85}
+.v1{background:var(--vert-profond)}.v2{background:#7A1F2B}.v3{background:var(--vert)}.v4{background:#3E6B2E}.v5{background:#8A5A1E}.v6{background:var(--brun)}
+.produit-txt{padding:14px 16px 16px}
+.produit h4{margin:0 0 4px;font-family:var(--titre);font-size:17px;color:var(--vert-profond)}
+.produit p{font-size:14px;color:#4a3b3b;line-height:1.45}
+@media (max-width:400px){.produit-txt{padding:12px}.produit h4{font-size:15px}.vignette svg{width:32px;height:32px}.vignette .ph{font-size:10px}}
+.formats{margin-top:12px;font-size:15px;color:#4a3b3b}
+.note{margin-top:28px;font-size:15px;background:var(--sable);border-left:4px solid var(--or);padding:12px 16px;border-radius:6px}
+.bientot{margin-top:48px;background:var(--sable);border-radius:12px;padding:24px}
+.bientot h3{font-size:20px;margin-bottom:12px}
+.bientot-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.bientot-grille h4{margin:0 0 4px;font-size:16px;color:var(--vert-profond)}
+.bientot-grille p{font-size:15px}
+.etiquette{display:inline-block;background:var(--or);color:var(--vert-profond);font-weight:700;font-size:12px;letter-spacing:1px;padding:3px 10px;border-radius:999px;text-transform:uppercase}
+
+/* Lean Canvas */
+.canvas{display:grid;gap:12px;margin-top:32px;grid-template-columns:1fr}
+.bloc{background:rgba(247,243,232,.06);border:1px solid rgba(247,243,232,.22);border-radius:12px;padding:18px 18px 20px}
+.bloc h3{font-size:17px;display:flex;gap:10px;align-items:center;margin-bottom:10px;color:var(--or-clair)}
+.bloc h3 .n{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--or-clair);color:var(--vert-profond);font-size:14px;align-items:center;justify-content:center;flex:none}
+.bloc ul{margin:0;padding-left:18px;font-size:15px}
+.bloc li{margin-bottom:6px}
+.bloc p{font-size:15px;margin-top:8px}
+.bloc em{color:#d9d2bf}
+.uvp{background:var(--creme);color:var(--brun)}
+.uvp h3{color:var(--vert-profond)}.uvp h3 .n{background:var(--vert-profond);color:var(--creme)}
+.uvp strong{color:var(--vert-profond)}
+.h{display:inline-block;font-size:11px;font-weight:700;background:var(--or-clair);color:var(--vert-profond);padding:0 6px;border-radius:4px;margin-left:4px;vertical-align:1px}
+.legende{margin-top:16px;font-size:15px;color:#d9d2bf}
+@media (min-width:760px){.canvas{grid-template-columns:repeat(2,minmax(0,1fr))}.uvp{grid-column:1/-1}}
+@media (min-width:1080px){
+  .canvas{grid-template-columns:repeat(5,minmax(0,1fr));grid-template-areas:"pb so uvp av cl" "pb km uvp ch cl" "co co co rv rv"}
+  .uvp{grid-column:auto}
+  .b1{grid-area:pb}.b2{grid-area:cl}.b3{grid-area:uvp}.b4{grid-area:so}.b5{grid-area:ch}.b6{grid-area:rv}.b7{grid-area:co}.b8{grid-area:km}.b9{grid-area:av}
+}
+
+/* Vision */
+.frise{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:16px;grid-template-columns:1fr;counter-reset:e}
+.etape{position:relative;background:#fff;border:1px solid var(--filet);border-radius:12px;padding:22px 22px 22px 76px}
+.etape::before{counter-increment:e;content:counter(e);position:absolute;left:20px;top:20px;width:40px;height:40px;border-radius:50%;background:var(--vert-profond);color:var(--creme);font-family:var(--titre);font-weight:700;display:flex;align-items:center;justify-content:center}
+.etape h3{font-size:19px;margin-bottom:4px}
+.etape p{font-size:15px}
+@media (min-width:860px){
+  .frise{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .etape{padding:76px 22px 22px}
+  .etape:not(:last-child)::after{content:"";position:absolute;top:40px;right:-17px;width:18px;height:3px;background:var(--or)}
+}
+
+/* Carte de visite */
+.cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin-top:28px}
+.cartes figure{margin:0}
+.cartes img{border-radius:10px;box-shadow:0 8px 28px rgba(29,58,20,.18);width:100%}
+.cartes figcaption{margin-top:8px;font-size:14px;font-weight:600;color:#4a3b3b}
+
+/* Contact */
+.contact-in{display:flex;flex-wrap:wrap;gap:32px;align-items:center}
+.coord{flex:999 1 420px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.coord-liste{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.coord-liste a,.coord-liste span{display:inline-flex;align-items:center;gap:12px;min-height:44px;color:var(--creme);text-decoration:none;font-size:18px;word-break:break-word}
+.coord-liste a:hover{color:var(--or-clair);text-decoration:underline;text-underline-offset:4px}
+.coord-liste svg{width:22px;height:22px;flex:none;color:var(--or-clair)}
+.qr{flex:1 1 220px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.qr img{width:200px;height:200px;background:#fff;border-radius:12px;padding:10px}
+.qr p{font-size:14px;text-align:center}
+
+/* Pied de page */
+.pied{background:#132709;color:var(--creme);padding:28px 0;font-size:14px;border-top:3px solid var(--vert)}
+.pied-in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center}
+.pied strong{color:var(--or-clair);font-family:var(--titre);font-weight:600}
+.pied a{color:var(--creme);min-height:44px;display:inline-flex;align-items:center}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<!-- En-tête -->
+<header class="entete sombre" id="haut">
+<div class="entete-in">
+<a class="marque" href="#contenu" aria-label="Maï Afrique, retour en haut de page">
+<img src="assets/logo-mai-afrique-192.webp" alt="" width="48" height="48">
+<span class="marque-txt"><span class="marque-nom">Maï Afrique</span><span class="marque-slogan">Agriculture durable au cœur de l'Afrique</span></span>
+</a>
+<nav class="nav" aria-label="Navigation principale">
+<a href="#mission">Mission</a>
+<a href="#gamme">Gamme</a>
+<a href="#lean-canvas">Lean Canvas</a>
+<a href="#vision">Vision</a>
+<a href="#carte">Carte de visite</a>
+</nav>
+<a class="btn btn-or" href="#contact">Nous contacter</a>
+</div>
+</header>
+
+<main id="contenu">
+
+<!-- Accroche -->
+<section class="hero" aria-labelledby="titre-accroche">
+<div class="wrap hero-in">
+<div class="hero-txt">
+<span class="badge">Forum Mali Kura · 11-12 décembre 2026 · Bamako</span>
+<h1 class="h1" id="titre-accroche">Le terroir malien, prêt à infuser.</h1>
+<p class="lead">Tisanes, thés et gourmandises à base de plantes et de produits du Mali, préparés avec les femmes qui les cultivent et les cueillent.</p>
+<div class="btns">
+<a class="btn btn-primaire" href="#gamme">Voir la gamme</a>
+<a class="btn btn-secondaire" href="#lean-canvas">Lean Canvas</a>
+</div>
+</div>
+<div class="hero-logo">
+<img src="assets/logo-mai-afrique-480.webp" srcset="assets/logo-mai-afrique-480.webp 480w, assets/logo-mai-afrique.webp 1200w" sizes="320px" width="480" height="480" alt="Logo Maï Afrique : silhouette d'une femme au foulard portant un enfant, sur la carte de l'Afrique, entourée de feuillages dans un cercle vert, avec la mention Agriculture durable au cœur de l'Afrique.">
+</div>
+</div>
+</section>
+
+<!-- Mission -->
+<section id="mission" aria-labelledby="titre-mission">
+<div class="wrap">
+<p class="surtitre">Notre mission</p>
+<h2 class="h2" id="titre-mission">Valoriser le terroir malien</h2>
+<p class="intro">Valoriser les plantes et produits du terroir malien à travers des transformations naturelles, avec les femmes qui les cultivent et les cueillent.</p>
+<div class="engagements">
+<div class="eng"><h3>Terroir</h3><p>Des plantes et fruits du Mali, sans artifice, avec un souci de fraîcheur et de qualité.</p></div>
+<div class="eng"><h3>Durable</h3><p>Des pratiques respectueuses des sols et des ressources.</p></div>
+<div class="eng"><h3>Humain</h3><p>Un partenariat équitable avec les productrices et cueilleuses locales.</p></div>
+</div>
+<div class="forum">
+<p><strong>Pourquoi ce forum ?</strong> Maï Afrique prépare une petite unité de transformation de produits locaux, destinée aux supermarchés du Mali, d'Afrique de l'Ouest et de l'AES, puis à l'export. Nous venons rencontrer des partenaires, des investisseurs et des distributeurs.</p>
+<p>Le Forum Mali Kura est un forum d'investissement organisé à Bamako les 11 et 12 décembre 2026 au CICB, par l'API-Mali, sous le ministère de l'Industrie et du Commerce.</p>
+</div>
+</div>
+</section>
+
+<!-- Gamme -->
+<section id="gamme" aria-labelledby="titre-gamme" style="background:var(--sable)">
+<div class="wrap">
+<p class="surtitre">Gamme de départ</p>
+<h2 class="h2" id="titre-gamme">Tisanes, thés et confitures</h2>
+<p class="intro">Des recettes simples, inspirées des usages traditionnels maliens, pensées pour le goût et le plaisir.</p>
+
+<div class="ligne">
+<h3>Tisanes et thés <small>Ligne 1</small></h3>
+<div class="produits">
+<!-- [PHOTO À AJOUTER] : remplacer chaque vignette par une vraie photo produit (webp) -->
+<article class="produit"><div class="vignette v1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 3C9 3 4 8 4 15c0 2 .5 4 1.5 6l1.7-1c-.6-1.2-1-2.5-1.1-3.9C9 15 12 12 13 8c-.3 3.5-2.4 6.6-5.6 8.3C14 16 19 11 20 3h-3Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Tisane Kinkeliba</h4><p>Douce, légèrement boisée.</p></div></article>
+<article class="produit"><div class="vignette v2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1.5 3 5 4 5 8a5 5 0 0 1-10 0c0-4 3.5-5 5-8Zm-1 16h2v4h-2z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Tisane Bissap</h4><p>Acidulée, rouge profond, bonne chaude ou glacée.</p></div></article>
+<article class="produit"><div class="vignette v3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 2h2v20h-2zM7 6l1.4-1.4 3 3L10 9 7 6Zm9.6-1.4L18 6l-3 3-1.4-1.4 3-3ZM6 12l1.4-1.4 3 3L9 15l-3-3Zm11.6-1.4L19 12l-3 3-1.4-1.4 3-3Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Tisane Citronnelle</h4><p>Fraîche, citronnée.</p></div></article>
+<article class="produit"><div class="vignette v4" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7 6 6 10 6 13a6 6 0 0 0 5 5.9V22h2v-3.1A6 6 0 0 0 18 13c0-3-1-7-6-11Zm1 14.8V9h-2v7.8A4 4 0 0 1 8 13c0-2 .7-4.7 4-7.9 3.3 3.2 4 5.9 4 7.9a4 4 0 0 1-3 3.8Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Tisane Menthe</h4><p>Fraîche et légère.</p></div></article>
+<article class="produit"><div class="vignette v5" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 14c0-3 2-5 4-5 1 0 1.5.5 2 1 .5-2 2-4 4-4 2.5 0 4 2 4 4.5S17 15 15 15c-.5 2-2 4-5 4s-5-2-5-5Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Tisane Gingembre</h4><p>Piquante et chaude.</p></div></article>
+<article class="produit"><div class="vignette v1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 8h14v3a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6V8Zm14 1h1a3 3 0 0 1 0 6h-1.5l.5-2h1a1 1 0 0 0 0-2h-1V9ZM3 19h16v2H3z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Mélange Kinkeliba-Citronnelle</h4><p>Le mélange doux du quotidien.</p></div></article>
+<article class="produit"><div class="vignette v2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 8h14v3a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6V8Zm14 1h1a3 3 0 0 1 0 6h-1.5l.5-2h1a1 1 0 0 0 0-2h-1V9ZM3 19h16v2H3z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Mélange Bissap-Gingembre-Menthe</h4><p>Fruité et tonique, très bon glacé.</p></div></article>
+<article class="produit"><div class="vignette v6" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 8h14v3a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6V8Zm14 1h1a3 3 0 0 1 0 6h-1.5l.5-2h1a1 1 0 0 0 0-2h-1V9ZM3 19h16v2H3z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Mélange Baobab-Hibiscus</h4><p>Acidulé et rafraîchissant.</p></div></article>
+<article class="produit"><div class="vignette v3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10l-1 3H8L7 3Zm-1 5h12l-1.2 9.5A3 3 0 0 1 13.8 20h-3.6a3 3 0 0 1-3-2.5L6 8Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Thé vert et menthe</h4><p>Le thé à la malienne, prêt à infuser.</p></div></article>
+</div>
+<p class="formats"><strong>Formats envisagés :</strong> sachets, vrac en sachet zip, petit format d'essai.</p>
+</div>
+
+<div class="ligne">
+<h3>Gourmandises <small>Ligne 5 · confitures</small></h3>
+<div class="produits">
+<article class="produit"><div class="vignette v5" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h10v3H7zM6 6h12a1 1 0 0 1 1 1v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a1 1 0 0 1 1-1Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Confiture de mangue</h4><p>Mangue de saison.</p></div></article>
+<article class="produit"><div class="vignette v2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h10v3H7zM6 6h12a1 1 0 0 1 1 1v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a1 1 0 0 1 1-1Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Confiture de bissap</h4><p>Acidulée, très colorée.</p></div></article>
+</div>
+<p class="formats"><strong>Format envisagé :</strong> bocal.</p>
+</div>
+
+<p class="note">Noms, formats et recettes en cours de validation. La composition détaillée, les poids et les prix seront communiqués prochainement.</p>
+
+<div class="bientot" aria-labelledby="titre-bientot">
+<span class="etiquette">Bientôt</span>
+<h3 id="titre-bientot" style="margin-top:10px">Gamme secondaire</h3>
+<div class="bientot-grille">
+<div><h4>Poudres</h4><p>Moringa, bissap, gingembre, baobab (sachet zip).</p></div>
+<div><h4>Sirops naturels</h4><p>Bissap, gingembre, baobab (bouteille, à diluer).</p></div>
+<div><h4>Coffrets</h4><p><strong>Découverte :</strong> 4 à 6 sachets de tisanes et thés assortis. <strong>Cadeau :</strong> tisane, confiture, poudre ou sirop au choix.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Lean Canvas -->
+<section id="lean-canvas" class="sombre" aria-labelledby="titre-canvas">
+<div class="wrap">
+<p class="surtitre">Modèle économique</p>
+<h2 class="h2" id="titre-canvas">Lean Canvas</h2>
+<p class="intro">Version de départ pour le Forum Mali Kura. Les points marqués <span class="h">H</span> sont des hypothèses à valider auprès des clients, des productrices et des distributeurs. Aucun chiffre financier à ce stade : le business case viendra ensuite.</p>
+
+<div class="canvas">
+
+<div class="bloc b1"><h3><span class="n">1</span>Problème</h3>
+<ul>
+<li>Les plantes et produits du terroir malien sont souvent vendus bruts ou peu valorisés, ce qui laisse peu de valeur aux productrices et cueilleuses.<span class="h">H</span></li>
+<li>L'offre locale de tisanes, thés et conserves, bien emballée et régulière, reste limitée dans les rayons des supermarchés.<span class="h">H</span></li>
+<li>Les consommateurs urbains et la diaspora cherchent des produits naturels, identifiables et de confiance, avec une origine claire.<span class="h">H</span></li>
+</ul>
+<p><em>Alternatives existantes : produits importés, vente en vrac sur les marchés, petite production artisanale sans marque ni conditionnement normalisé.</em></p>
+</div>
+
+
+<div class="bloc b2"><h3><span class="n">2</span>Segments de clientèle</h3>
+<ul>
+<li><strong>Départ :</strong> ménages urbains, boutiques et épiceries, marchés, foires et salons, ventes en ligne.</li>
+<li><strong>Ensuite :</strong> supermarchés du Mali, hôtels, restaurants, pharmacies et boutiques bio.</li>
+<li><strong>Plus tard :</strong> distributeurs d'Afrique de l'Ouest et de l'AES, diaspora, importateurs en Europe et en Chine.</li>
+</ul>
+<p><em>Premiers clients visés : amateurs de produits locaux et naturels, acheteurs de coffrets cadeaux, restaurateurs et hôtels qui valorisent le terroir.</em></p>
+</div>
+
+
+<div class="bloc b3 uvp"><h3><span class="n">3</span>Proposition de valeur unique</h3>
+<p><strong>Des tisanes, thés et gourmandises 100 % terroir malien, de la cueillette des productrices jusqu'à la tasse.</strong></p>
+<p>Une marque simple et chaleureuse, qui garantit l'origine, la qualité régulière et un partenariat équitable avec les femmes de la filière.</p>
+<p><em style="color:#5b4b4b">Concept en une phrase : « Le terroir malien, prêt à infuser ».</em></p>
+</div>
+
+
+<div class="bloc b4"><h3><span class="n">4</span>Solution</h3>
+<ul>
+<li><strong>Départ :</strong> tisanes et thés, confitures.</li>
+<li><strong>Ensuite :</strong> poudres, sirops naturels, coffrets.</li>
+<li><strong>Chaîne :</strong> achat auprès de productrices partenaires, séchage et transformation, conditionnement soigné, marque identifiable.</li>
+<li><strong>Cap :</strong> une petite unité de transformation de produits locaux.</li>
+</ul>
+</div>
+
+
+<div class="bloc b5"><h3><span class="n">5</span>Canaux</h3>
+<ul>
+<li>Stands, foires et forums.</li>
+<li>TikTok, Reels et WhatsApp, avec la fondatrice face caméra.</li>
+<li>Boutiques, épiceries fines, hôtels et restaurants.</li>
+<li>Supermarchés (moyen terme).</li>
+<li>E-commerce et coffrets pour la diaspora (plus tard).</li>
+<li>Export vers l'Europe et la Chine (phase finale).</li>
+</ul>
+</div>
+
+
+<div class="bloc b6"><h3><span class="n">6</span>Sources de revenus</h3>
+<ul>
+<li>Vente directe au détail (stands, en ligne).</li>
+<li>Vente en gros aux boutiques, hôtels, restaurants et supermarchés.</li>
+<li>Coffrets et cadeaux d'entreprise.</li>
+<li>À terme : marque blanche, export.</li>
+</ul>
+<p><em>Prix, marges et volumes : détaillés dans le business case à venir.</em></p>
+</div>
+
+
+<div class="bloc b7"><h3><span class="n">7</span>Structure de coûts</h3>
+<ul>
+<li>Achat des plantes et fruits auprès des productrices.</li>
+<li>Emballage et étiquetage conformes.</li>
+<li>Atelier, séchage, équipements de transformation.</li>
+<li>Hygiène, normes et certifications.</li>
+<li>Marketing, contenus vidéo, salons.</li>
+<li>Transport et distribution ; personnel et formation des productrices.</li>
+</ul>
+</div>
+
+
+<div class="bloc b8"><h3><span class="n">8</span>Indicateurs clés</h3>
+<ul>
+<li>Productrices et cueilleuses partenaires.</li>
+<li>Quantité de plantes transformées par mois.</li>
+<li>Références vendues et points de vente.</li>
+<li>Taux de réachat des clients.</li>
+<li>Marge brute par produit.</li>
+<li>Supermarchés et distributeurs signés.</li>
+</ul>
+</div>
+
+
+<div class="bloc b9"><h3><span class="n">9</span>Avantage compétitif</h3>
+<p style="margin-top:0"><em>À construire dans le temps :</em></p>
+<ul>
+<li>Un ancrage terroir fort, porté par une fondatrice identifiable.</li>
+<li>Un réseau de productrices partenaires et des contrats d'approvisionnement.</li>
+<li>Une gamme cohérente, élargie progressivement.</li>
+<li>Des certifications et un standard de qualité régulier.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Vision industrielle -->
+<section id="vision" aria-labelledby="titre-vision">
+<div class="wrap">
+<p class="surtitre">Vision industrielle</p>
+<h2 class="h2" id="titre-vision">Du Mali vers l'export, en trois étapes</h2>
+<p class="intro">Le cap : une petite unité industrielle de transformation de produits locaux.</p>
+<ol class="frise">
+<li class="etape"><h3>Mali</h3><p>Lancement de la marque, ventes directes, premiers points de vente.</p></li>
+<li class="etape"><h3>Afrique de l'Ouest et AES</h3><p>Supermarchés et distributeurs régionaux, petite unité de transformation.</p></li>
+<li class="etape"><h3>Export</h3><p>Marchés européens et chinois, avec les normes et certifications correspondantes.</p></li>
+</ol>
+</div>
+</section>
+
+<!-- Carte de visite -->
+<section id="carte" aria-labelledby="titre-carte" style="background:var(--sable)">
+<div class="wrap">
+<p class="surtitre">Carte de visite</p>
+<h2 class="h2" id="titre-carte">Gardez nos coordonnées</h2>
+<p class="intro">Recto et verso de la carte distribuée au Forum Mali Kura. Le fichier PDF est prêt pour l'impression (85 × 55 mm, fonds perdus de 3 mm).</p>
+<div class="cartes">
+<figure>
+<a href="assets/carte-recto.webp" download="carte-mai-afrique-recto.webp"><img src="assets/carte-recto.webp" width="1005" height="651" loading="lazy" alt="Recto de la carte de visite : logo Maï Afrique, Mayi Bathily, Fondatrice, Tisanes, thés et gourmandises du terroir malien, +223 76 61 23 54, mayiafrique.contact@gmail.com, Bamako, Mali."></a>
+<figcaption>Recto</figcaption>
+</figure>
+<figure>
+<a href="assets/carte-verso.webp" download="carte-mai-afrique-verso.webp"><img src="assets/carte-verso.webp" width="1005" height="651" loading="lazy" alt="Verso de la carte de visite : Maï Afrique, Agriculture durable au cœur de l'Afrique, Tisanes et thés, Confitures, Poudres, sirops et coffrets, QR code vers ce site, Forum Mali Kura, 11-12 décembre 2026, Bamako."></a>
+<figcaption>Verso</figcaption>
+</figure>
+</div>
+<div class="btns" style="margin-top:24px">
+<a class="btn btn-primaire" href="carte/carte-de-visite-mai-afrique.pdf" download>Télécharger le PDF (recto + verso)</a>
+</div>
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="sombre" aria-labelledby="titre-contact">
+<div class="wrap contact-in">
+<div class="coord">
+<p class="surtitre">Contact</p>
+<h2 class="h2" id="titre-contact" style="margin:0">Parlons partenariat</h2>
+<p>Investisseurs, distributeurs, institutions, productrices : retrouvons-nous au Forum Mali Kura ou écrivez-nous.</p>
+<p style="font-family:var(--titre);font-size:22px;font-weight:600;margin-top:6px">Mayi Bathily <span style="font-family:'Inter',sans-serif;font-size:16px;font-weight:500;color:var(--or-clair)">· Fondatrice</span></p>
+<ul class="coord-liste">
+<li><a href="tel:+22376612354"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>+223 76 61 23 54</a></li>
+<li><a href="mailto:mayiafrique.contact@gmail.com"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.2L4 7.4V17h16V7.4l-8 4.8ZM5.2 7 12 11l6.8-4H5.2Z"/></svg>mayiafrique.contact@gmail.com</a></li>
+<li><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7Zm0 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/></svg>Bamako, Mali</span></li>
+</ul>
+<div class="btns" style="margin-top:6px">
+<a class="btn btn-or" href="tel:+22376612354">Appeler</a>
+<a class="btn btn-or" href="mailto:mayiafrique.contact@gmail.com?subject=Ma%C3%AF%20Afrique%20%E2%80%93%20Forum%20Mali%20Kura">Écrire un e-mail</a>
+</div>
+</div>
+<div class="qr">
+<img src="assets/qr-mai-afrique.webp" width="200" height="200" alt="QR code menant à ce site : jondoland-pixel.github.io/mai-afrique" loading="lazy">
+<p>Partagez ce site :<br>jondoland-pixel.github.io/mai-afrique</p>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="pied">
+<div class="wrap pied-in">
+<p><strong>Agriculture durable au cœur de l'Afrique</strong></p>
+<p>© 2026 Maï Afrique · <a href="#contenu">Haut de page ↑</a></p>
+</div>
+</footer>
+</body>
+</html>
