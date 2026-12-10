@@ -111,6 +111,9 @@ section{padding:64px 0}
 .produit{background:#fff;border:1px solid var(--filet);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .vignette{aspect-ratio:16/7;display:flex;align-items:center;justify-content:center;position:relative;color:var(--creme)}
 .vignette svg{width:44px;height:44px;opacity:.9}
+.vignette.photo{aspect-ratio:4/3;background:var(--sable)}
+.vignette.photo img{width:100%;height:100%;object-fit:cover}
+.vignette.photo .ph{background:rgba(29,58,20,.75);color:var(--creme);padding:2px 8px;border-radius:999px;opacity:1}
 .vignette .ph{position:absolute;bottom:6px;right:8px;font-size:11px;font-weight:600;letter-spacing:.5px;opacity:.85}
 .v1{background:var(--vert-profond)}.v2{background:#7A1F2B}.v3{background:var(--vert)}.v4{background:#3E6B2E}.v5{background:#8A5A1E}.v6{background:var(--brun)}
 .produit-txt{padding:14px 16px 16px}
@@ -245,16 +248,16 @@ section{padding:64px 0}
 <div class="ligne">
 <h3>Tisanes et thés</h3>
 <div class="produits">
-<!-- [PHOTO À AJOUTER] : remplacer chaque vignette par une vraie photo produit (webp) -->
-<article class="produit"><div class="vignette v1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 3C9 3 4 8 4 15c0 2 .5 4 1.5 6l1.7-1c-.6-1.2-1-2.5-1.1-3.9C9 15 12 12 13 8c-.3 3.5-2.4 6.6-5.6 8.3C14 16 19 11 20 3h-3Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Tisane Kinkeliba</h4><p>Douce, légèrement boisée.</p></div></article>
-<article class="produit"><div class="vignette v2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1.5 3 5 4 5 8a5 5 0 0 1-10 0c0-4 3.5-5 5-8Zm-1 16h2v4h-2z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Tisane Bissap</h4><p>Acidulée, rouge profond, bonne chaude ou glacée.</p></div></article>
-<article class="produit"><div class="vignette v3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 2h2v20h-2zM7 6l1.4-1.4 3 3L10 9 7 6Zm9.6-1.4L18 6l-3 3-1.4-1.4 3-3ZM6 12l1.4-1.4 3 3L9 15l-3-3Zm11.6-1.4L19 12l-3 3-1.4-1.4 3-3Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Tisane Citronnelle</h4><p>Fraîche, citronnée.</p></div></article>
-<article class="produit"><div class="vignette v4" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7 6 6 10 6 13a6 6 0 0 0 5 5.9V22h2v-3.1A6 6 0 0 0 18 13c0-3-1-7-6-11Zm1 14.8V9h-2v7.8A4 4 0 0 1 8 13c0-2 .7-4.7 4-7.9 3.3 3.2 4 5.9 4 7.9a4 4 0 0 1-3 3.8Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Tisane Menthe</h4><p>Fraîche et légère.</p></div></article>
-<article class="produit"><div class="vignette v5" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 14c0-3 2-5 4-5 1 0 1.5.5 2 1 .5-2 2-4 4-4 2.5 0 4 2 4 4.5S17 15 15 15c-.5 2-2 4-5 4s-5-2-5-5Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Tisane Gingembre</h4><p>Piquante et chaude.</p></div></article>
-<article class="produit"><div class="vignette v1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 8h14v3a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6V8Zm14 1h1a3 3 0 0 1 0 6h-1.5l.5-2h1a1 1 0 0 0 0-2h-1V9ZM3 19h16v2H3z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Mélange Kinkeliba-Citronnelle</h4><p>Le mélange doux du quotidien.</p></div></article>
-<article class="produit"><div class="vignette v2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 8h14v3a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6V8Zm14 1h1a3 3 0 0 1 0 6h-1.5l.5-2h1a1 1 0 0 0 0-2h-1V9ZM3 19h16v2H3z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Mélange Bissap-Gingembre-Menthe</h4><p>Fruité et tonique, très bon glacé.</p></div></article>
-<article class="produit"><div class="vignette v6" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 8h14v3a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6V8Zm14 1h1a3 3 0 0 1 0 6h-1.5l.5-2h1a1 1 0 0 0 0-2h-1V9ZM3 19h16v2H3z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Mélange Baobab-Hibiscus</h4><p>Acidulé et rafraîchissant.</p></div></article>
-<article class="produit"><div class="vignette v3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10l-1 3H8L7 3Zm-1 5h12l-1.2 9.5A3 3 0 0 1 13.8 20h-3.6a3 3 0 0 1-3-2.5L6 8Z"/></svg><span class="ph">Photo à venir</span></div><div class="produit-txt"><h4>Thé vert et menthe</h4><p>Le thé à la malienne, prêt à infuser.</p></div></article>
+<!-- Photos d'illustration Unsplash (licence Unsplash) : à remplacer par les vraies photos produits -->
+<article class="produit"><div class="vignette photo"><img src="assets/tisane-kinkeliba.webp" width="800" height="600" loading="lazy" alt="Bol de tisane ambrée entouré de feuilles vertes (photo d'illustration)."><span class="ph">Illustration</span></div><div class="produit-txt"><h4>Tisane Kinkeliba</h4><p>Douce, légèrement boisée.</p></div></article>
+<article class="produit"><div class="vignette photo"><img src="assets/tisane-bissap.webp" width="800" height="600" loading="lazy" alt="Tasse de tisane rouge posée sur des fleurs de bissap séchées (photo d'illustration)."><span class="ph">Illustration</span></div><div class="produit-txt"><h4>Tisane Bissap</h4><p>Acidulée, rouge profond, bonne chaude ou glacée.</p></div></article>
+<article class="produit"><div class="vignette photo"><img src="assets/tisane-citronnelle.webp" width="800" height="600" loading="lazy" alt="Tiges de citronnelle fraîches (photo d'illustration)."><span class="ph">Illustration</span></div><div class="produit-txt"><h4>Tisane Citronnelle</h4><p>Fraîche, citronnée.</p></div></article>
+<article class="produit"><div class="vignette photo"><img src="assets/tisane-menthe.webp" width="800" height="600" loading="lazy" alt="Feuilles de menthe fraîche (photo d'illustration)."><span class="ph">Illustration</span></div><div class="produit-txt"><h4>Tisane Menthe</h4><p>Fraîche et légère.</p></div></article>
+<article class="produit"><div class="vignette photo"><img src="assets/tisane-gingembre.webp" width="800" height="600" loading="lazy" alt="Verre de tisane au gingembre, racines de gingembre et cannelle (photo d'illustration)."><span class="ph">Illustration</span></div><div class="produit-txt"><h4>Tisane Gingembre</h4><p>Piquante et chaude.</p></div></article>
+<article class="produit"><div class="vignette photo"><img src="assets/melange-kinkeliba-citronnelle.webp" width="800" height="600" loading="lazy" alt="Touffe de citronnelle vue de dessus (photo d'illustration)."><span class="ph">Illustration</span></div><div class="produit-txt"><h4>Mélange Kinkeliba-Citronnelle</h4><p>Le mélange doux du quotidien.</p></div></article>
+<article class="produit"><div class="vignette photo"><img src="assets/melange-bissap-gingembre-menthe.webp" width="800" height="600" loading="lazy" alt="Théière en verre versant une infusion rouge (photo d'illustration)."><span class="ph">Illustration</span></div><div class="produit-txt"><h4>Mélange Bissap-Gingembre-Menthe</h4><p>Fruité et tonique, très bon glacé.</p></div></article>
+<article class="produit"><div class="vignette photo"><img src="assets/melange-baobab-hibiscus.webp" width="800" height="600" loading="lazy" alt="Fruit de baobab ouvert (photo d'illustration)."><span class="ph">Illustration</span></div><div class="produit-txt"><h4>Mélange Baobab-Hibiscus</h4><p>Acidulé et rafraîchissant.</p></div></article>
+<article class="produit"><div class="vignette photo"><img src="assets/the-vert-menthe.webp" width="800" height="600" loading="lazy" alt="Thé versé dans des verres garnis de menthe (photo d'illustration)."><span class="ph">Illustration</span></div><div class="produit-txt"><h4>Thé vert et menthe</h4><p>Le thé à la malienne, prêt à infuser.</p></div></article>
 </div>
 <p class="formats"><strong>Formats envisagés :</strong> sachets, vrac en sachet zip, petit format d'essai.</p>
 </div>
@@ -433,6 +436,7 @@ section{padding:64px 0}
 <footer class="pied">
 <div class="wrap pied-in">
 <p><strong>Agriculture durable au cœur de l'Afrique</strong></p>
+<p style="font-size:13px;color:#cfc8b4">Photos d'illustration des tisanes et thés : <a href="https://unsplash.com/fr" style="color:inherit">Unsplash</a></p>
 <p>© 2026 Maï Afrique · <a href="#contenu">Haut de page ↑</a></p>
 </div>
 </footer>
